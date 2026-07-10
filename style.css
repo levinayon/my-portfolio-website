@@ -1,0 +1,189 @@
+*{
+    padding: 0;
+    margin: 0;
+     font-family: "Open Sans", sans-serif;
+     background-color: rgb(242, 239, 217);
+}
+
+header{
+    background-color: rgb(2, 6, 78);
+}
+.logo{
+    font-weight: bolder;
+    font-size: 40;
+    background-color: rgb(1, 2, 49);
+    color: rgb(3, 146, 186);
+}
+
+.common-btn{
+    background-color: rgb(3, 146, 186);
+    padding: 6px 9px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 20px;
+    color: rgb(248, 245, 241);
+    border: none;
+    cursor: pointer;
+}
+.outline-btn{
+    background-color: rgb(230, 245, 249);
+    padding: 6px 9px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 20px;
+    color: rgb(154, 127, 127);
+    border: 1px solid rgb(130, 229, 229);
+    cursor: pointer;
+}
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+nav{
+    background-color: rgb(1, 2, 49);
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 10px;
+    align-items: center;
+}
+ul li a{
+    text-decoration: none;
+}
+.hero-parent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   max-width: 1200px;
+   margin: auto;
+   background-color: rgb(242, 239, 217);
+}
+img{
+    height: 400px;
+    width: 300px;
+}
+.hero-left p{
+    font-weight: 600;
+    font-size: 20px;
+}
+.hero-left h2{
+    font-weight: bold;
+    font-size: 40px;
+    color: rgb(130, 229, 229);
+    margin-bottom: 12px;
+}
+.logo-n{
+    color: orange;
+}
+.logo-m{
+    color: purple;
+}
+.my{
+    color: rgb(71, 7, 154);
+}
+.hero-left-btn-parent{
+    margin: 12px;
+}
+.about-parent{
+    background-color:rgb(242, 239, 217) ;
+    margin: 70px auto;
+    border-radius: 10px;
+    padding: 35px;
+    text-align: center;
+}
+.about-parent p{
+    margin: 10px 0;
+}
+.about-box-parent{
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+.about-box-parent  .box{
+    background-color: rgb(18, 18, 17) ;
+}
+.what-i-do-parent{
+    margin: 60px auto;
+    text-align: center;
+}
+.what-i-do-card-container{
+   margin-top: 20px;
+   display: flex;
+   justify-content: space-between; 
+   gap: 8px;
+}
+.what-i-do-card img{
+    height: 60px;
+    width: 40px;
+}
+.what-i-do-card-container .what-i-do-card{
+border:2px solid orange ;
+padding: 8px;
+border-radius: 10px;
+text-align: left;
+}
+.edu{
+    margin-top: 60px;
+    text-align: center;
+}
+.edu-b{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+.edu .edu-b{
+    border:2px solid orange;
+    padding: 8px;
+    border-radius: 10px;
+    text-align: left;
+}
+.edu-c{
+    color: blueviolet;
+    font-weight: bold;
+    font-style: italic;
+    border:2px solid orange;
+    padding: 8px;
+    border-radius: 10px;
+    text-align: left;
+
+}
+
+.my-work-parent{
+    text-align: center;
+}
+.gallery{
+    margin-top: 20px;
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 250px;
+    grid-template-areas: none;
+}
+.gallery img{
+     height: 100%;
+     width: 100%;
+     object-fit: cover;
+}
+footer{
+    text-align: center;
+    margin-top: 70px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+.age{
+    height: 50px;
+    width: 50px;
+    justify-content: center;
+    display: flex;
+    gap: 5px;
+    text-align: center;
+    padding: 8px;
+    
+}
